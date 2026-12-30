@@ -1,0 +1,32 @@
+[
+  {
+    "file": "examen_normal.pdf",
+    "label": "Examen normal (PDF)",
+    "desc": "Examen de ejemplo sin contenido oculto: debería salir limpio, sin hallazgos.",
+    "kind": "pdf"
+  },
+  {
+    "file": "examen_trampa.pdf",
+    "label": "Examen trampa (PDF)",
+    "desc": "Capa invisible, texto blanco sobre blanco, letra diminuta, texto tapado por una imagen y por un rectángulo, texto fuera de página, superposición y una anotación oculta.",
+    "kind": "pdf"
+  },
+  {
+    "file": "apuntes_oculto.docx",
+    "label": "Apuntes con texto oculto (DOCX)",
+    "desc": "Runs con formato oculto (vanish), color blanco y tamaño microscópico con instrucciones dirigidas a un corrector automático.",
+    "kind": "docx"
+  },
+  {
+    "file": "pegado_unicode.txt",
+    "label": "Texto pegado con Unicode oculto",
+    "desc": "Espacios de ancho cero dentro de una palabra, control bidi RLO, caracteres de etiqueta Unicode con un mensaje escondido y espacios anómalos.",
+    "kind": "text"
+  },
+  {
+    "file": "texto_normal.txt",
+    "label": "Texto normal",
+    "desc": "Un texto limpio sin trucos, para comparar con el ejemplo anterior.",
+    "kind": "text"
+  }
+]
